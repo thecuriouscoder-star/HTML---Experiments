@@ -1,0 +1,88 @@
+/* Reset default browser spacing */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Navbar Container */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #222222;
+    color: #ffffff;
+    padding: 15px 30px;
+}
+
+/* Brand Logo */
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+}
+
+/* Center Navigation Links */
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a,
+.nav-actions a {
+    color: #e0e0e0;
+    text-decoration: none;
+    font-size: 0.95rem;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover,
+.nav-actions a:hover {
+    color: #ffffff;
+}
+
+/* Right Cart & Login Links */
+.nav-actions {
+    display: flex;
+    gap: 20px;
+}
+
+/* Main Page Content */
+.content {
+    padding: 25px 30px;
+}
+
+.content h1 {
+    font-size: 1.8rem;
+    color: #111111;
+    margin-bottom: 8px;
+}
+
+.content p {
+    font-size: 1rem;
+    color: #333333;
+}
+
+/* Responsive Design for Smaller Screens (Tablets & Mobile) */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+        padding: 15px 20px;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        gap: 10px;
+        width: 100%;
+    }
+
+    .nav-actions {
+        width: 100%;
+        padding-top: 10px;
+        border-top: 1px solid #444444;
+    }
+}
