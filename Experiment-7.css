@@ -1,0 +1,61 @@
+/* Main container */
+.container {
+    border: 1px solid black;
+    padding: 10px;
+    width: 95%;
+    height: 150px;
+    margin: 20px auto;
+}
+
+/* Header */
+header {
+    display: block;
+    background-color: lightgray;
+    text-align: center;
+    padding: 10px;
+    font-size: 14px;
+}
+
+/* Highlight Website */
+header span {
+    color: red;
+    display: inline;
+}
+
+/* First navigation menu */
+.menu {
+    margin-top: 8px;
+}
+
+/* First row links */
+.menu a {
+    display: inline-block;
+    background-color: lightblue;
+    padding: 6px;
+    margin-right: 3px;
+    color: black;
+    text-decoration: underline;
+    float: left;
+}
+
+/* Second navigation menu */
+.menu2 {
+    clear: both;
+    margin-top: 30px;
+}
+
+/* Second row links */
+.menu2 a {
+    display: inline-block;
+    background-color: lightgreen;
+    padding: 6px;
+    margin-right: 3px;
+    color: black;
+    text-decoration: none;
+    float: left;
+}
+
+/* Clear floated elements */
+.clear {
+    clear: both;
+}
